@@ -1,4 +1,5 @@
 Welcome to the Coronavium wiki!
+April 12, 2020.
 
 In this story, Coronavium updates you something about the  Covid-19 from Fairygodboss.
 

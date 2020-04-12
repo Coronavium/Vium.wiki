@@ -27,5 +27,10 @@ According to the Bureau of Labor Statistics, people in the retail trade industry
 ## 7. Construction.
 The construction industry has shed 29,000 employees since March 1 and will likely continue to cut payrolls due to closed construction sites and lost projects. 
 
+
+# How should we change the status?
+Experts advice us to make an adaptation to the status, but we are not going to give up to the issue. Don't you think so?
+
+
 Source: FairyGodBoss.com.
 According to research done by Moody's, it's not true that all industries will be hit hard by a COVID-19 fueled recession. Instead, certain industries are at especially high risk. Mark Zandi, chief economist at Moody’s, listed five industries as “most at risk” in a research note. These are those five — together, they account for about 24 million U.S. jobs.
